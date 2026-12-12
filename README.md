@@ -24,6 +24,19 @@ const repantrixve18 = {
   },
   offTrack: ["Gaming 🎮", "Cats 🐱", "Formula 1 🏎️"]
 };
+```
+
+> *"Box, box! Tulis kode bersih, ngebut kayak di lintasan."*
+
+</td>
+<td width="37%" align="center" valign="middle">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXp1Z3J6Z3J6Z3J6Z3J6Z3J6Z3J6Z3J6Z3J6Z3J6Z3J6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9iJmN0PWc/JIX9t2j0ZTN9S/giphy.gif" width="100%" alt="Cat coding" />
+  <br/>
+  <sub><b>Pit Crew Cat</b> • Debugging Mode</sub>
+</td>
+</tr>
+</table>
+
 <br/>
 
 ## 📡 Connect With Me
@@ -54,6 +67,7 @@ const repantrixve18 = {
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
+
 <br/>
 
 ## 📊 Pit Wall Analytics
