@@ -16,7 +16,7 @@
 <table>
   <tr>
     <td width="62%" valign="top">
-      <h3>🏎️ DRIVER PROFILE & PIT WALL</h3>
+      <h3>PROFILE</h3>
       <p>
         Yo! Gue <b>Repantrixve18</b>, siswa SMK jurusan pengembangan web yang lagi fokus nge-build <i>real-world projects</i> dengan kecepatan penuh. Di luar jam ngoding, gue hobi main game, santai bareng kucing, dan mantau balapan F1 (tentu saja dukung banteng biru, bukan tim sebelah 👀).
       </p>
@@ -41,7 +41,7 @@
 
 ---
 
-### ⚙️ CAR SPECS & TECH STACK (AERODYNAMICS)
+### ⚙️ SKILLS
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
