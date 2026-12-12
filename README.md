@@ -1,6 +1,6 @@
 <!-- F1 Racing Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0600EF,50:1E41FF,100:DC0000&height=190&section=header&text=REPANTIXVE18&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=F1%20Enthusiast%20%7C%20SMK%20Web%20Developer%20%7C%20Red%20Bull%20Supporter&descAlignY=62&descSize=15&animation=fadeIn" width="100%" />
+  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0600EF,50:1E41FF,100:DC0000&height=190&section=header&text=REPANTIXVE18&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=F1%20Enthusiast%20%7C%20SMK%20Web%20Developer%20%7C%20Red%20Bull%20Supporter&descAlignY=62&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving&color=0:0600EF,50:1E41FF,100:DC0000&height=190&section=header&text=REPANTIXVE18&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=F1%20Enthusiast%20%7C%20SMK%20Web%20Developer%20%7C%20Red%20Bull%20Supporter&descAlignY=62&descSize=15&animation=fadeIn)" width="100%" />
 </div>
 
 <br/>
