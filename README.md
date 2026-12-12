@@ -5,7 +5,7 @@
 
 **Web Developer | SMK Student | Oracle Red Bull Racing Supporter**
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/repantrixve18)
+[![Portofolio](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/repantrixve18)
 [![Email](https://img.shields.io/badge/GMAIL-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:repannugraha187@gmail.com)
 [![Formula 1](https://img.shields.io/badge/F1-E10600?style=flat-square&logo=f1&logoColor=white)](https://www.formula1.com/)
 
