@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0600EF,50:1E41FF,100:DC0000&height=175&section=header&text=Welcome,%20repantrixve18&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Developer%20%7C%20F1%20%26%20Red%20Bull%20Racing%20Enthusiast&descAlignY=62&descSize=15&animation=fadeIn" width="100%" />
-</div>
 
 <div align="center">
 
