@@ -23,7 +23,7 @@ I'm an SMK student and web developer based in Indonesia, focused on building rea
 
 ---
 
-## Tech Stack
+## SKILLS
 
 <div align="center">
 
@@ -48,9 +48,9 @@ I'm an SMK student and web developer based in Indonesia, focused on building rea
 ## Featured Projects
 
 <details>
-<summary><strong>SMK Web Project 1</strong> — Web Application (HTML · CSS · JavaScript · Tailwind CSS)</summary>
+<summary><strong>Project 1</strong> — Game-Spongebob-arcade (HTML · CSS · JavaScript · Railway + Laravel)</summary>
 <br/>
-Responsive web project built during SMK practice to sharpen frontend layout, UI styling, and interactive behavior.
+Responsive game built during SMK practice to sharpen frontend layout, UI styling, and interactive behavior.
 </details>
 
 <details>
