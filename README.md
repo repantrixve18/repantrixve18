@@ -48,15 +48,33 @@ I'm an SMK student and web developer based in Indonesia, focused on building rea
 ## Featured Projects
 
 <details>
-<summary><strong>Project 1</strong> — Game-Spongebob-arcade (HTML · CSS · JavaScript · Railway + Laravel)</summary>
+<summary><strong><a href="https://github.com/repantrixve18/PHOTOBOOTH-PROJECT">PHOTOBOOTH-PROJECT</a></strong> — Laravel Web Application</summary>
 <br/>
-Responsive game built during SMK practice to sharpen frontend layout, UI styling, and interactive behavior.
+Web application built with a Laravel project structure (`app`, `routes`, `resources`, `database`) for photobooth workflows.
 </details>
 
 <details>
-<summary><strong>SMK Web Project 2</strong> — Full-Stack App (PHP · Laravel)</summary>
+<summary><strong><a href="https://github.com/repantrixve18/KASIR_PROJECT">KASIR_PROJECT</a></strong> — Blade · Cashier Application</summary>
 <br/>
-Web application built with PHP and Laravel covering routing, CRUD workflows, and structured backend logic.
+Cashier web project built using Blade templates.
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/repantrixve18/KASIR_FRONTEND">KASIR_FRONTEND</a></strong> — JavaScript · Cashier Frontend</summary>
+<br/>
+Frontend interface for the cashier application built with JavaScript.
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/repantrixve18/E-Kantin">E-Kantin</a></strong> — PHP · Canteen Web App</summary>
+<br/>
+Canteen web application built with PHP.
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/repantrixve18/TOKO-SEMBAKO">TOKO-SEMBAKO</a></strong> — C# · Grocery Store App</summary>
+<br/>
+Application for grocery store operations built with C#.
 </details>
 
 ---
