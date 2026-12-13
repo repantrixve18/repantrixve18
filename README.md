@@ -61,7 +61,6 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
 #### Tools & Other
 <p>
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/CPANEL-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
 </p>
 
 </div>
