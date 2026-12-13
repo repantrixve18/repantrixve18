@@ -3,17 +3,17 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1c1c24,100:2b2d42&height=180&section=header&text=🦇%20Welcome,%20UsernameLo%20🦇&fontSize=34&fontColor=f5c518&fontAlignY=40&desc=Web%20Developer&descSize=18&descAlignY=62&descColor=cccccc" width="100%" />
 
   <!-- Sub-headline -->
-  <p><strong>Web Developer | Student of [Nama Sekolah/Kampus] | [Role/Komunitas Lo]</strong></p>
+  <p><strong>Web Developer | Student of [SMKN 1 SUBANG] | TIM IT]</strong></p>
 
   <!-- Social Media & Portfolio Badges (Dark & Gold Theme) -->
   <p>
     <a href="https://link-portfolio-lo.com" target="_blank">
       <img src="https://img.shields.io/badge/PORTFOLIO-121212?style=for-the-badge&logo=vercel&logoColor=f5c518" alt="Portfolio" />
     </a>
-    <a href="https://linkedin.com/in/username-lo" target="_blank">
+    <a href="https://linkedin.com/in/Repantrinugraha" target="_blank">
       <img src="https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=f5c518" alt="LinkedIn" />
     </a>
-    <a href="https://instagram.com/username-lo" target="_blank">
+    <a href="https://instagram.com/Repantrixve18" target="_blank">
       <img src="https://img.shields.io/badge/INSTAGRAM-121212?style=for-the-badge&logo=instagram&logoColor=f5c518" alt="Instagram" />
     </a>
   </p>
