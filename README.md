@@ -79,7 +79,7 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
   <ul>
     <li><strong>Key Features:</strong> Live browser camera capture, custom frame overlays, instant QR code sharing, and real-time event gallery.</li>
     <li><strong>Tech Stack:</strong> Next Js,Laravel,Vite, Tailwind CSS</li>
-    <li><strong>Links:</strong> <a href="https://github.com/username/repo-photobooth">Source Code<;
+    <li><strong>Links:</strong> <a href="https://github.com/username/repo-photobooth">Source Code
 </details>
 
 <details>
@@ -92,8 +92,7 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
   <ul>
     <li><strong>Key Features:</strong> Multi-game arcade hub, character selection, player name gate, and real-time leaderboard integration.</li>
     <li><strong>Tech Stack:</strong> CSS3, Vanilla JavaScript, Laravel, MySQL,Railway</li>
-    <li><strong>Links:</strong> <a href="https://github.com/username/Game-Spongebob">Source Code</a> • <a href="https://demo-game-lo.com">Play Game</a></li>
-  </ul>
+    <li><strong>Links:</strong> <a href="https://github.com/username/Game-Spongebob">Source Code
 </details>
 
 <details>
@@ -106,8 +105,7 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
   <ul>
     <li><strong>Key Features:</strong> Daily & category-based menu filtering, online food ordering, loyalty rewards system, transaction tracking, and canteen menu management (CRUD) secured with prepared SQL statements.</li>
     <li><strong>Tech Stack:</strong> PHP (MySQLi), MySQL, Tailwind CSS, JavaScript</li>
-    <li><strong>Links:</strong> <a href="https://github.com/username/E-Kantin">Source Code</a></li>
-  </ul>
+    <li><strong>Links:</strong> <a href="https://github.com/username/E-Kantin">Source Code
 </details>
 
 ---
