@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Banner Header Tema Kelelawar -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1c1c24,100:2b2d42&height=180&section=header&text=🦇%20Welcome,%20Repantrixve%20🦇&fontSize=34&fontColor=f5c518&fontAlignY=40&desc=Web%20Developer&descSize=18&descAlignY=62&descColor=cccccc" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1c1c24,100:2b2d42&height=180&section=header&text=%20Welcome,%20Repantrixve%20&fontSize=34&fontColor=f5c518&fontAlignY=40&desc=Web%20Developer&descSize=18&descAlignY=62&descColor=cccccc" width="100%" />
 
   <!-- Sub-headline -->
   <p><strong>Web Developer | Student of SMKN 1 SUBANG | TIM IT </strong></p>
