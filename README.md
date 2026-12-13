@@ -1,93 +1,125 @@
+<div align="center">
+  <!-- Banner Header Tema Kelelawar -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1c1c24,100:2b2d42&height=180&section=header&text=🦇%20Welcome,%20UsernameLo%20🦇&fontSize=34&fontColor=f5c518&fontAlignY=40&desc=Web%20Developer&descSize=18&descAlignY=62&descColor=cccccc" width="100%" />
+
+  <!-- Sub-headline -->
+  <p><strong>Web Developer | Student of [Nama Sekolah/Kampus] | [Role/Komunitas Lo]</strong></p>
+
+  <!-- Social Media & Portfolio Badges (Dark & Gold Theme) -->
+  <p>
+    <a href="https://link-portfolio-lo.com" target="_blank">
+      <img src="https://img.shields.io/badge/PORTFOLIO-121212?style=for-the-badge&logo=vercel&logoColor=f5c518" alt="Portfolio" />
+    </a>
+    <a href="https://linkedin.com/in/username-lo" target="_blank">
+      <img src="https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=f5c518" alt="LinkedIn" />
+    </a>
+    <a href="https://instagram.com/username-lo" target="_blank">
+      <img src="https://img.shields.io/badge/INSTAGRAM-121212?style=for-the-badge&logo=instagram&logoColor=f5c518" alt="Instagram" />
+    </a>
+  </p>
+</div>
+
+---
+
+### About Me
+
+I'm a self-taught full stack developer based in Indonesia, currently focusing on building modern web applications end-to-end — from responsive frontends to robust backend panels and clean deployment workflows.
+
+- 🔭 Currently building **[Nama Project Utama Lo]**
+- 🌱 Exploring **[Skill/Teknologi yang Lagi Dipelajari]**
+- 🛡️ Interested in **[Minat Khusus, misal: Application Security / UI Design / Computer Vision]**
+- ⚡ Fun fact: **[Fakta unik singkat tentang lo]**
+
+---
+
+### Tech Stack
 
 <div align="center">
 
-# Welcome, repantrixve18
+#### Frontend
+<p>
+  <img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-**Web Developer | SMK Student | Oracle Red Bull Racing Supporter**
+#### Backend
+<p>
+  <img src="https://img.shields.io/badge/LARAVEL-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/FILAMENT-FDAE4B?style=for-the-badge&logo=laravel&logoColor=black" alt="Filament" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+</p>
 
-[![Portofolio](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/repantrixve18)
-[![Email](https://img.shields.io/badge/GMAIL-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:repannugraha187@gmail.com)
-[![Formula 1](https://img.shields.io/badge/F1-E10600?style=flat-square&logo=f1&logoColor=white)](https://www.formula1.com/)
+#### Mobile
+<p>
+  <img src="https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/DART-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+</p>
+
+#### Tools & Other
+<p>
+  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/CPANEL-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
+</p>
 
 </div>
 
 ---
 
-## About Me
+### Featured Projects
 
-I'm an SMK student and web developer based in Indonesia, focused on building real-world web applications with clean UI and structured backend logic. Outside of coding, I follow Formula 1 (backing Oracle Red Bull Racing), play games, and hang out with cats.
-
-* **Building:** Real-world web projects and responsive web applications using modern frontend and PHP/Laravel stacks
-* **Learning:** Full-stack web architecture, clean code structure, and practical deployment workflows
-* **Off-Track:** Formula 1 race weekends, gaming, and cat content
-
----
-
-## SKILLS
-
-<div align="center">
-
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Backend
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-### Tools & Workflow
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## Featured Projects
-
-<details>
-<summary><strong><a href="https://github.com/repantrixve18/PHOTOBOOTH-PROJECT">PHOTOBOOTH-PROJECT</a></strong> — Laravel Web Application</summary>
-<br/>
-Web application built with a Laravel project structure (`app`, `routes`, `resources`, `database`) for photobooth workflows.
+<details open>
+  <summary><strong>Nama Project 1</strong> — React (Vite)</summary>
+  <br />
+  <p>
+    Deskripsi singkat tentang project pertama lo, fitur utamanya apa aja, dan masalah apa yang diselesain sama aplikasi ini.
+  </p>
+  <ul>
+    <li><strong>Tech Stack:</strong> React, Tailwind CSS, Vite</li>
+    <li><strong>Links:</strong> <a href="https://github.com/username/repo-1">Source Code</a> • <a href="https://demo-project-1.com">Live Demo</a></li>
+  </ul>
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/repantrixve18/KASIR_PROJECT">KASIR_PROJECT</a></strong> — Blade · Cashier Application</summary>
-<br/>
-Cashier web project built using Blade templates.
+  <summary><strong>Nama Project 2</strong> — Laravel + Filament</summary>
+  <br />
+  <p>
+    Deskripsi singkat tentang project kedua lo. Klik panah di samping judul buat buka/tutup detailnya.
+  </p>
+  <ul>
+    <li><strong>Tech Stack:</strong> Laravel, Filament, MySQL</li>
+    <li><strong>Links:</strong> <a href="https://github.com/username/repo-2">Source Code</a></li>
+  </ul>
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/repantrixve18/KASIR_FRONTEND">KASIR_FRONTEND</a></strong> — JavaScript · Cashier Frontend</summary>
-<br/>
-Frontend interface for the cashier application built with JavaScript.
-</details>
-
-<details>
-<summary><strong><a href="https://github.com/repantrixve18/E-Kantin">E-Kantin</a></strong> — PHP · Canteen Web App</summary>
-<br/>
-Canteen web application built with PHP.
-</details>
-
-<details>
-<summary><strong><a href="https://github.com/repantrixve18/TOKO-SEMBAKO">TOKO-SEMBAKO</a></strong> — C# · Grocery Store App</summary>
-<br/>
-Application for grocery store operations built with C#.
+  <summary><strong>Nama Project 3</strong> — Flutter</summary>
+  <br />
+  <p>
+    Deskripsi singkat tentang aplikasi mobile atau project eksperimen lo lainnya.
+  </p>
+  <ul>
+    <li><strong>Tech Stack:</strong> Flutter, Dart, Provider</li>
+    <li><strong>Links:</strong> <a href="https://github.com/username/repo-3">Source Code</a></li>
+  </ul>
 </details>
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0600EF,50:1E41FF,100:DC0000&height=95&section=footer" width="100%" />
-</div>
+### Reach Me
 
-<div align="center">
+<p>Tertarik buat kolaborasi, diskusi project, atau sekadar say hi? Langsung kontak aja lewat platform di bawah ini:</p>
 
-**Reach me:**
-
-Gmail: [repannugraha187@gmail.com](mailto:repannugraha187@gmail.com)  
-GitHub: [github.com/repantrixve18](https://github.com/repantrixve18)
-
-</div>
+<p>
+  <a href="mailto:emailkamu@gmail.com">
+    <img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=f5c518" alt="Email" />
+  </a>
+  <a href="https://wa.me/6281234567890" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-121212?style=for-the-badge&logo=whatsapp&logoColor=f5c518" alt="WhatsApp" />
+  </a>
+  <a href="https://discord.com/users/id-discord-lo" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-121212?style=for-the-badge&logo=discord&logoColor=f5c518" alt="Discord" />
+  </a>
+</p>
