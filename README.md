@@ -71,38 +71,43 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
 ### Featured Projects
 
 <details open>
-  <summary><strong>Nama Project 1</strong> — React (Vite)</summary>
+  <summary><strong>Web Photobooth Platform</strong> — Next.js + Laravel</summary>
   <br />
   <p>
-    Deskripsi singkat tentang project pertama lo, fitur utamanya apa aja, dan masalah apa yang diselesain sama aplikasi ini.
+    An interactive web-based photobooth platform designed for school events and live gatherings. Visitors can snap photos directly from their browser, apply custom event frames, and instantly download or share their results via QR code—while organizers manage templates and event galleries through a centralized admin dashboard.
   </p>
   <ul>
-    <li><strong>Tech Stack:</strong> React, Tailwind CSS, Vite</li>
-    <li><strong>Links:</strong> <a href="https://github.com/username/repo-1">Source Code</a> • <a href="https://demo-project-1.com">Live Demo</a></li>
+    <li><strong>Key Features:</strong> Live browser camera capture, custom frame overlays, instant QR code sharing, and real-time event gallery.</li>
+    <li><strong>Tech Stack:</strong> Js, Laravel,Vite, Tailwind CSS</li>
+    <li><strong>Links:</strong> <a href="https://github.com/username/repo-photobooth">Source Code</a> • <a href="https://demo-photobooth.com">Live Demo</a></li>
   </ul>
 </details>
 
 <details>
-  <summary><strong>Nama Project 2</strong> — Laravel + Filament</summary>
+  <details>
+  <summary><strong>SpongeBob Arcade Hub</strong> — JavaScript & Laravel</summary>
   <br />
   <p>
-    Deskripsi singkat tentang project kedua lo. Klik panah di samping judul buat buka/tutup detailnya.
+    A browser-based SpongeBob-themed mini-game collection featuring multiple interactive arcade modes (such as Jellyfish and Plankton challenges) backed by a Laravel API. Players can choose their favorite character, enter a custom player name, and compete for top spots on a global leaderboard.
   </p>
   <ul>
-    <li><strong>Tech Stack:</strong> Laravel, Filament, MySQL</li>
-    <li><strong>Links:</strong> <a href="https://github.com/username/repo-2">Source Code</a></li>
+    <li><strong>Key Features:</strong> Multi-game arcade hub, character selection, player name gate, and real-time leaderboard integration.</li>
+    <li><strong>Tech Stack:</strong> CSS3, Vanilla JavaScript, Laravel, MySQL,Railway</li>
+    <li><strong>Links:</strong> <a href="https://github.com/username/Game-Spongebob">Source Code</a> • <a href="https://demo-game-lo.com">Play Game</a></li>
   </ul>
 </details>
 
 <details>
-  <summary><strong>Nama Project 3</strong> — Flutter</summary>
+  <details>
+  <summary><strong>E-Kantin (School Canteen Web App)</strong> — Native PHP & MySQL</summary>
   <br />
   <p>
-    Deskripsi singkat tentang aplikasi mobile atau project eksperimen lo lainnya.
+    A full-stack digital school canteen platform designed to streamline daily food ordering and canteen management. Students can browse healthy menus filtered by day and category, place orders online, and earn loyalty rewards, while canteen staff manage menu items and monitor transactions through dedicated views.
   </p>
   <ul>
-    <li><strong>Tech Stack:</strong> Flutter, Dart, Provider</li>
-    <li><strong>Links:</strong> <a href="https://github.com/username/repo-3">Source Code</a></li>
+    <li><strong>Key Features:</strong> Daily & category-based menu filtering, online food ordering, loyalty rewards system, transaction tracking, and canteen menu management (CRUD) secured with prepared SQL statements.</li>
+    <li><strong>Tech Stack:</strong> PHP (MySQLi), MySQL, Tailwind CSS, JavaScript</li>
+    <li><strong>Links:</strong> <a href="https://github.com/username/E-Kantin">Source Code</a></li>
   </ul>
 </details>
 
