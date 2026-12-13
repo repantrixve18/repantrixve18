@@ -26,9 +26,9 @@
 I'm a self-taught full stack developer based in Indonesia, currently focusing on building modern web applications end-to-end — from responsive frontends to robust backend panels and clean deployment workflows.
 
 - Currently building **Game-Spongebob-arcade**
-- 🌱 Exploring **Ai and Blockchain**
-- 🛡️ Interested in **Web Developer and full-stack Dev**
-- ⚡ Fun fact: **Fueled by iced Americano and always hyped to turn cool ideas into real web apps!**
+- Exploring **Ai and Blockchain**
+- Interested in **Web Developer and full-stack Dev**
+- Fun fact: **Fueled by iced Americano and always hyped to turn cool ideas into real web apps!**
 
 ---
 
