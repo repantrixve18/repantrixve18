@@ -78,9 +78,8 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
   </p>
   <ul>
     <li><strong>Key Features:</strong> Live browser camera capture, custom frame overlays, instant QR code sharing, and real-time event gallery.</li>
-    <li><strong>Tech Stack:</strong> Js, Laravel,Vite, Tailwind CSS</li>
-    <li><strong>Links:</strong> <a href="https://github.com/username/repo-photobooth">Source Code</a> • <a href="https://demo-photobooth.com">Live Demo</a></li>
-  </ul>
+    <li><strong>Tech Stack:</strong> Next Js,Laravel,Vite, Tailwind CSS</li>
+    <li><strong>Links:</strong> <a href="https://github.com/username/repo-photobooth">Source Code<;
 </details>
 
 <details>
