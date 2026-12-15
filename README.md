@@ -1,9 +1,9 @@
 <div align="center">
   <!-- Banner Header Tema Gelap Kelelawar -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1c1c24,100:2b2d42&height=180&section=header&text=🦇%20Welcome,%20repantrixve18%20🦇&fontSize=34&fontColor=f5c518&fontAlignY=40&desc=Web%20Developer&descSize=18&descAlignY=62&descColor=cccccc" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1c1c24,100:2b2d42&height=180&section=header&text=%20Welcome,%20repantrixve18%20&fontSize=34&fontColor=f5c518&fontAlignY=40&desc=Web%20Developer&descSize=18&descAlignY=62&descColor=cccccc" width="100%" />
 
   <!-- Sub-headline -->
-  <p><strong>Web Developer | Student of [Nama Sekolah/Kampus] | [Role/Komunitas Lo]</strong></p>
+  <p><strong>Web Developer | Student of SMKN 1 SUBANG | TIM IT PINGGIR JURANG</strong></p>
 
   <!-- Social Media & Portfolio Badges -->
   <p>
@@ -25,10 +25,10 @@
 
 I'm a self-taught full stack developer based in Indonesia, currently focusing on building modern web applications end-to-end — from responsive frontends to robust backend panels and clean deployment workflows.
 
-- 🔭 Currently building **Web Photobooth Platform** for school events & live gatherings
-- 🌱 Exploring **Laravel, Filament, & modern full-stack workflows**
-- 🛡️ Interested in **application security & interactive web apps**
-- ⚡ Fun fact: **Quiet at first, powered by a good Americano, and unstoppable once I dive into code!**
+- Currently building **Game-spongebob-arcade** for school events 
+-  Exploring **Laravel, Filament, & modern full-stack workflows**
+-  Interested in **application security & interactive web apps**
+-  Fun fact: **Quiet at first, powered by a good Americano, and unstoppable once I dive into code!**
 
 ---
 
@@ -131,8 +131,7 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
 <br />
 
 <div align="center">
-  <!-- Ganti src dengan path gambar stiker F1 & kucing ngetik yang lo upload ke repo -->
-  <img src="assets/f1-car-sticker.png" alt="Red Bull F1 Sticker" width="140" />
+  <img src="max-verstappen.gif" alt="Max Verstappen GIF" width="220" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/cat-typing-sticker.png" alt="Typing Cat Sticker" width="140" />
+  <img src="typing-cats.gif" alt="Typing Cats GIF" width="180" />
 </div>
