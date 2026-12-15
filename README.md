@@ -133,5 +133,5 @@ I'm a self-taught full stack developer based in Indonesia, currently focusing on
 <div align="center">
   <img src="max-verstappen.gif" alt="Max Verstappen GIF" width="220" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="ayrthon-senna" alt="ayrthon senna GIF" width="180" />
+  <img src="ayrthon-senna.gif" alt="ayrthon senna GIF" width="180" />
 </div>
